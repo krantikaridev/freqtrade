@@ -1,3 +1,5 @@
+> **NOT MAINTAINED (1 Jan 2027).** This project is parked for good: dry-run only, never traded live. See [`docs/WIND-DOWN.md`](docs/WIND-DOWN.md). No further changes are planned.
+
 # freqtrade — Hybrid Sleeve (MVP)
 
 ## Live dry-run champ (2026-09-09)
